@@ -1,0 +1,215 @@
+{
+  "main": {
+    "id": "8e845289a2f4a3c7",
+    "type": "split",
+    "children": [
+      {
+        "id": "4e87597fbc4ae90c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cb51ca2ba0030711",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "003_PYTEST_TUTORIAL/06 SKIP FAIL STOP TESTS.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "06 SKIP FAIL STOP TESTS"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "97cd3c7a033ed90b",
+    "type": "split",
+    "children": [
+      {
+        "id": "8518468a77a4ab6f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8fcb2cc2012a255d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "a7dce02421cfba50",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "e32b8d83c2584a86",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 531.5
+  },
+  "right": {
+    "id": "7595e4055efb92c3",
+    "type": "split",
+    "children": [
+      {
+        "id": "931ef3b2c2d13cf6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cd6f74c0edc7352d",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "001_SQL_UDEMY/17. CONVERSION FUNCTIONS.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 17. CONVERSION FUNCTIONS"
+            }
+          },
+          {
+            "id": "34eda1a798b8c314",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "001_SQL_UDEMY/17. CONVERSION FUNCTIONS.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 17. CONVERSION FUNCTIONS"
+            }
+          },
+          {
+            "id": "def6fb7ce4eccd2f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "2e7979c3817a3ad0",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "001_SQL_UDEMY/17. CONVERSION FUNCTIONS.md"
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 17. CONVERSION FUNCTIONS"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "cb51ca2ba0030711",
+  "lastOpenFiles": [
+    "003_PYTEST_TUTORIAL.zip",
+    "003_PYTEST_TUTORIAL/05 PARAMETERIZE TEST.md",
+    "003_PYTEST_TUTORIAL/06 SKIP FAIL STOP TESTS.md",
+    "003_PYTEST_TUTORIAL/04 PYTEST FIXTURES.md",
+    "003_PYTEST_TUTORIAL/02 GROUP TEST USING MARKERS.md",
+    "003_PYTEST_TUTORIAL/03 pytest.ini file.md",
+    "003_PYTEST_TUTORIAL/01 PYTEST RUN COMMANDS.md",
+    "001_SQL_UDEMY/12. FUNCTIONS - chatacter functions.md",
+    "003_PYTEST_TUTORIAL",
+    "003_MOBILE APP TESTING.md",
+    "Untitled 1.md",
+    "Pasted image 20240820101650.png",
+    "Untitled.md",
+    "001_SQL_UDEMY/09. LOGICAL OPERATORS.md",
+    "001_SQL_UDEMY/20. CENERAL FUNCTIONS - NVL.md",
+    "001_SQL_UDEMY/17. CONVERSION FUNCTIONS.md",
+    "001_SQL_UDEMY/14. FUNCTIONS - date functions.md",
+    "001_SQL_UDEMY/05. EXPRESSIONS.md",
+    "001_SQL_UDEMY/06. DUAL table.md",
+    "001_SQL_UDEMY/07. SELECTION -  WHERE.md",
+    "001_SQL_UDEMY/10. OPERATORS EXECUTION SEQUENCE.md",
+    "001_SQL_UDEMY/13. FUNCTIONS - numeric functions.md",
+    "001_SQL_UDEMY/23. JOIN.md",
+    "Pasted image 20250421162917.png",
+    "Pasted image 20250421162157.png",
+    "Pasted image 20250421155900.png",
+    "Pasted image 20250421154426.png",
+    "Pasted image 20250421153931.png",
+    "Pasted image 20250421153616.png",
+    "Pasted image 20250421152923.png",
+    "Pasted image 20250421152833.png",
+    "Pasted image 20250421151842.png",
+    "001_SQL_UDEMY/22. GROUP BY.md",
+    "001_SQL_UDEMY/21. NVL2.md",
+    "001_SQL_UDEMY/16. __________________________.md",
+    "001_SQL_UDEMY/15. HOMEWORK 4.md",
+    "001_SQL_UDEMY/11. ORDER BY.md",
+    "002_CYPRESS_UDEMY",
+    "001_SQL_UDEMY",
+    "TestNG",
+    "Java",
+    "Spring",
+    "Selenium",
+    "Cypress",
+    "Как тестируют в Google",
+    "OOP_2"
+  ]
+}
