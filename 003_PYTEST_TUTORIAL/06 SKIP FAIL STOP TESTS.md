@@ -82,7 +82,7 @@ SKIPPED [1] test_skip.py:28: Repo is not complete
 
 ___________________________________________
 
-### TEST FAIL
+#### TEST FAIL
 
 ````cpp title:Failed_test
 import pytest  
@@ -144,7 +144,7 @@ XPASS test_fail.py::Test_Math::test_cube_number - Result & Assert Are Correct
 
 ________________________________________
 
-### STOP TEST
+#### STOP TEST
 
 ````cpp title:Stop_command
 pytest test_stop.py --maxfail=1

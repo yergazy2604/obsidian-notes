@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "003_PYTEST_TUTORIAL/06 SKIP FAIL STOP TESTS.md",
+                "file": "003_PYTEST_TUTORIAL/08 GENERATING REPORTS.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "06 SKIP FAIL STOP TESTS"
+              "title": "08 GENERATING REPORTS"
             }
           }
         ]
@@ -165,13 +165,15 @@
   },
   "active": "cb51ca2ba0030711",
   "lastOpenFiles": [
+    "003_PYTEST_TUTORIAL/07 PAGE OBJECT.md",
+    "003_PYTEST_TUTORIAL/08 GENERATING REPORTS.md",
+    "003_PYTEST_TUTORIAL/01 PYTEST RUN COMMANDS.md",
+    "003_PYTEST_TUTORIAL/06 SKIP FAIL STOP TESTS.md",
     "003_PYTEST_TUTORIAL.zip",
     "003_PYTEST_TUTORIAL/05 PARAMETERIZE TEST.md",
-    "003_PYTEST_TUTORIAL/06 SKIP FAIL STOP TESTS.md",
     "003_PYTEST_TUTORIAL/04 PYTEST FIXTURES.md",
     "003_PYTEST_TUTORIAL/02 GROUP TEST USING MARKERS.md",
     "003_PYTEST_TUTORIAL/03 pytest.ini file.md",
-    "003_PYTEST_TUTORIAL/01 PYTEST RUN COMMANDS.md",
     "001_SQL_UDEMY/12. FUNCTIONS - chatacter functions.md",
     "003_PYTEST_TUTORIAL",
     "003_MOBILE APP TESTING.md",
@@ -201,7 +203,6 @@
     "001_SQL_UDEMY/21. NVL2.md",
     "001_SQL_UDEMY/16. __________________________.md",
     "001_SQL_UDEMY/15. HOMEWORK 4.md",
-    "001_SQL_UDEMY/11. ORDER BY.md",
     "002_CYPRESS_UDEMY",
     "001_SQL_UDEMY",
     "TestNG",
@@ -209,7 +210,6 @@
     "Spring",
     "Selenium",
     "Cypress",
-    "Как тестируют в Google",
-    "OOP_2"
+    "Как тестируют в Google"
   ]
 }
